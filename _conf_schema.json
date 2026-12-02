@@ -1,0 +1,60 @@
+{
+  "say_enabled": {
+    "description": "是否启用指令复述（关掉后本插件完全不响应消息）",
+    "type": "bool",
+    "default": true
+  },
+  "say_prefixes": {
+    "description": "唤醒指令前缀，可多个，用逗号分隔，默认 #说",
+    "type": "string",
+    "default": "#说",
+    "hint": "前缀后可直接跟内容，空格或冒号都会被自动去掉。建议选群里不容易出现的写法，避免误触。"
+  },
+  "say_awake_qqs": {
+    "description": "允许使用复述指令的 QQ 号白名单，超级管理员无需重复填写",
+    "type": "list",
+    "default": [],
+    "hint": "填 QQ 号字符串即可。白名单优先于角色判定。"
+  },
+  "say_allow_admin": {
+    "description": "是否把 core_auth 认定的「普通管理员」也放开（默认只给超级管理员）",
+    "type": "bool",
+    "default": false
+  },
+  "say_max_chars": {
+    "description": "单次复述的字数上限，超出部分截断（0 = 不限制）",
+    "type": "int",
+    "default": 300
+  },
+  "say_group_only": {
+    "description": "是否只在群聊生效（私聊不响应）",
+    "type": "bool",
+    "default": false
+  },
+  "say_record_enabled": {
+    "description": "是否把每次复述写进本插件的数据文件（says.jsonl，便于追溯）",
+    "type": "bool",
+    "default": true
+  },
+  "say_into_context_enabled": {
+    "description": "是否把复述内容补进 chat_context 的上下文缓存，让模型知道这句已经说过",
+    "type": "bool",
+    "default": true,
+    "hint": "需要安装 astrbot_plugin_chat_context。本插件不会因此产生主动发言。"
+  },
+  "say_reply_on_denied": {
+    "description": "未授权的人发这个指令时，是否回一句「没有权限」（默认静默，当作普通消息交给后面处理）",
+    "type": "bool",
+    "default": false
+  },
+  "say_selftest_enabled": {
+    "description": "是否允许授权者用指令前缀加自测跑插件自检",
+    "type": "bool",
+    "default": true
+  },
+  "say_audit_enabled": {
+    "description": "是否额外写一份审计流水（audit.jsonl：谁、在哪、复述多少字、是否截断）",
+    "type": "bool",
+    "default": true
+  }
+}
