@@ -4,7 +4,8 @@ display_name: 指令复述
 short_desc: 免@指令复述，命中前缀后原样发出内容，不进 LLM
 desc: |
   指令复述插件。命中前缀后通过 context.send_message 直发并 stop_event，不经过 LLM，不做文风改写。默认仅超级管理员可用，可配置白名单 QQ 或放开给普通管理员。复述内容可写入 chat_context 缓存，本插件不产生主动发言。core_auth 与 chat_context 均为软依赖，缺失时自动降级。
-author: 秉烛
+author: 秉烛
+repo: https://github.com/Planetarium2025/astrbot_plugin_say
 version: 1.0.0
 support_platforms:
   - aiocqhttp
