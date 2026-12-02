@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" width="180" alt="astrbot_plugin_say"></p>
+
 # 指令复述 astrbot_plugin_say
 
 在群里发指令前缀加内容，机器人就把内容原样发出来。不用 @，不经过 LLM，不消耗 token，也不做任何文风改写。
